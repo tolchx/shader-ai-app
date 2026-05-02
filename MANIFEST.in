@@ -1,0 +1,7 @@
+include README.md
+include LICENSE
+include VERSION
+include requirements.txt
+recursive-include backend *.py
+recursive-include frontend *.html *.js *.css
+recursive-include tests *.py

@@ -1,0 +1,18 @@
+# Credits
+
+## Libraries & Tools
+- [FastAPI](https://fastapi.tiangolo.com/) - Web framework
+- [Socket.IO](https://socket.io/) - Real-time communication
+- [MongoDB](https://www.mongodb.com/) - Database
+- [Ace Editor](https://ace.c9.io/) - Code editor
+- [Tailwind CSS](https://tailwindcss.com/) - CSS framework
+- [WebGL](https://www.khronos.org/webgl/) - Graphics rendering
+
+## Inspiration
+- [Shadertoy](https://www.shadertoy.com/) - Shader sharing platform
+- [The Book of Shaders](https://thebookofshaders.com/) - Shader education
+- [GLSL Sandbox](http://glslsandbox.com/) - Online shader editor
+
+## Special Thanks
+- The open-source community
+- All contributors and users

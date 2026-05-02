@@ -1,0 +1,11 @@
+# Global owners
+* @tolch
+
+# Backend
+/backend/ @tolch
+
+# Frontend
+/frontend/ @tolch
+
+# Documentation
+*.md @tolch
